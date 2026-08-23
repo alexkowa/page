@@ -525,12 +525,20 @@
       }
 
       .footer .wrap {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: space-between;
-        gap: 16px;
+        display: grid;
+        gap: 10px;
         border-top: 1px solid rgba(23, 35, 38, 0.12);
         padding-top: 24px;
+      }
+
+      .footer p {
+        max-width: 900px;
+        margin: 0;
+        font-size: 0.94rem;
+      }
+
+      .footer strong {
+        color: var(--ink);
       }
 
       @media (max-width: 900px) {
@@ -1390,8 +1398,17 @@
 
     <footer class="footer">
       <div class="wrap">
-        <span>Alexander Kowarik</span>
-        <span>Official statistics, open-source methods, and statistical computing.</span>
+        <p><strong>Site owner:</strong> DI Dr. Alexander Kowarik</p>
+        <p><strong>Place of residence:</strong> Vienna, Austria</p>
+        <p>
+          <strong>Purpose of this website:</strong> Personal website about professional
+          and scientific activities, research, open-source software, statistics, and data science.
+        </p>
+        <p>
+          This is a private website. The views and opinions expressed here are personal
+          and do not necessarily represent Statistics Austria, European projects, or any
+          other institution mentioned on this site.
+        </p>
       </div>
     </footer>
 
